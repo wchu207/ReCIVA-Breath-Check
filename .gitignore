@@ -1,0 +1,10 @@
+Output/*
+results/*
+data/*
+.idea
+.idea/*
+build
+build/*
+__pycache__/*
+dist
+dist/*
